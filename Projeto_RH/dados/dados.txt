@@ -1,0 +1,6 @@
+1;Dolfh;Pdunlqj;2025-11-15:F,2025-11-20:X,2025-12-01:F,2025-12-05:X,|C++ Avançado::2025-11-15,Python Básico::2025-10-10,Gestão de Tempo::2025-09-20,|Excelente desempenho::2025-11-10,Reunião mensal::2025-11-05,
+2;Ere;WL;2025-11-18:F,2025-11-22:X,2025-12-02:F,|Java Fundamentos::2025-10-20,SQL Básico::2025-09-15,|Participação em projeto X::2025-11-05,Observação sobre TI::2025-10-25,
+3;Fduod;UK;2025-11-19:F,2025-11-21:X,2025-12-03:F,2025-12-07:X,|Gestão de Projetos::2025-09-30,Comunicação Eficaz::2025-10-12,|Nota sobre RH::2025-10-15,Reunião trimestral::2025-11-12,
+4;Gdtxhodv;Pdunlqj;2025-11-16:F,2025-11-23:X,|Excel Avançado::2025-09-22,PowerPoint::2025-10-05,|Treinamento interno::2025-11-01,
+5;Iulvbqf;WL;2025-11-17:F,2025-11-24:X,|C# Fundamentos::2025-10-18,JavaScript::2025-11-02,|Observação de performance::2025-11-08,
+6;Dtxhp;UK;2025-11-18:F,2025-11-25:X,2025-12-04:F,|Liderança::2025-09-30,Gestão de Conflitos::2025-10-15,|Nota de avaliação::2025-11-10,
