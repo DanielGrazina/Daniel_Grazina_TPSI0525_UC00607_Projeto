@@ -61,6 +61,7 @@ void guardarDados(const std::vector<Colaborador> &lista)
     }
     for (auto &c : lista)
     {
+        //Encriptar dados
         f << c.id << ";"
           << cifra(c.nome) << ";"
           << cifra(c.departamento) << ";";
@@ -101,8 +102,9 @@ void carregarDados(std::vector<Colaborador> &lista, int &nextId)
     int maxId = 0;
     while (std::getline(f, linha))
     {
-        if (linha.empty())
+        if (linha.empty()) //ignorar caso vazia
             continue;
+        
         std::stringstream ss(linha);
         Colaborador c;
         std::string campo;
@@ -133,7 +135,7 @@ void carregarDados(std::vector<Colaborador> &lista, int &nextId)
             std::string item;
             while (std::getline(sm, item, ','))
             {
-                if (item.size() < 3)
+                if (item.size() < 3)//ignorar caso vazio
                     continue;
                 auto pos = item.find(':');
                 if (pos == std::string::npos)
@@ -153,7 +155,7 @@ void carregarDados(std::vector<Colaborador> &lista, int &nextId)
             std::string item;
             while (std::getline(sf, item, ','))
             {
-                if (item.empty())
+                if (item.empty())//ignorar caso vazio
                     continue;
                 auto pos = item.find("::");
                 if (pos == std::string::npos)
@@ -163,7 +165,7 @@ void carregarDados(std::vector<Colaborador> &lista, int &nextId)
             }
         }
 
-        // notas rest of line
+        // notas
         if (!std::getline(ss, campo))
             campo = "";
         if (!campo.empty())
@@ -172,7 +174,7 @@ void carregarDados(std::vector<Colaborador> &lista, int &nextId)
             std::string item;
             while (std::getline(sn, item, ','))
             {
-                if (item.empty())
+                if (item.empty())//ignorar caso vazio
                     continue;
                 auto pos = item.find("::");
                 if (pos == std::string::npos)
@@ -199,6 +201,7 @@ void listarColaboradores(const std::vector<Colaborador> &lista)
     }
 }
 
+//Função utilitária
 int escolherColaborador(const std::vector<Colaborador> &lista)
 {
     if (lista.empty())

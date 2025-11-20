@@ -5,16 +5,19 @@
 #include <map>
 #include <vector>
 
+//Estrutura da formação/curso
 struct Formacao {
     std::string nome_curso;
     std::string data_conclusao; // YYYY-MM-DD
 };
 
+//Estrutura de notas
 struct Nota {
     std::string texto;
     std::string data; // YYYY-MM-DD
 };
 
+//Estrutura dos colaboradores
 struct Colaborador {
     int id;
     std::string nome;

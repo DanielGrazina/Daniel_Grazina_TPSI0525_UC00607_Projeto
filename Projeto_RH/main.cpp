@@ -6,6 +6,7 @@
 #endif
 
 int main() {
+//Permitir caracters especiais na consola    
 #ifdef _WIN32
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
@@ -15,10 +16,12 @@ int main() {
     if (GetConsoleMode(hOut, &mode)) SetConsoleMode(hOut, mode | 0x0004);
 #endif
 
+    //carregar dados
     std::vector<Colaborador> lista;
     int nextId = 1;
     carregarDados(lista, nextId);
 
+    //variavel de opção do menu
     int opc;
     do {
         limparEcrã();
